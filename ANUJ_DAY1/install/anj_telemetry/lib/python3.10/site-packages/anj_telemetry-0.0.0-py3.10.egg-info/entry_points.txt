@@ -1,0 +1,3 @@
+[console_scripts]
+telemetry_publisher = anj_telemetry.telemetry_publisher:main
+

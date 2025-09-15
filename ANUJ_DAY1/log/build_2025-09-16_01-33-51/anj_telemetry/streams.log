@@ -1,0 +1,21 @@
+[0.498s] Invoking command in '/home/anuj/ANUJ_DAY1/src/anj_telemetry': PYTHONPATH=/home/anuj/ANUJ_DAY1/build/anj_telemetry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anuj/ANUJ_DAY1/install/anj_telemetry/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/anj_telemetry build --build-base /home/anuj/ANUJ_DAY1/build/anj_telemetry/build install --record /home/anuj/ANUJ_DAY1/build/anj_telemetry/install.log --single-version-externally-managed install_data
+[0.683s] running egg_info
+[0.684s] writing ../../build/anj_telemetry/anj_telemetry.egg-info/PKG-INFO
+[0.684s] writing dependency_links to ../../build/anj_telemetry/anj_telemetry.egg-info/dependency_links.txt
+[0.684s] writing entry points to ../../build/anj_telemetry/anj_telemetry.egg-info/entry_points.txt
+[0.684s] writing requirements to ../../build/anj_telemetry/anj_telemetry.egg-info/requires.txt
+[0.685s] writing top-level names to ../../build/anj_telemetry/anj_telemetry.egg-info/top_level.txt
+[0.686s] reading manifest file '../../build/anj_telemetry/anj_telemetry.egg-info/SOURCES.txt'
+[0.687s] writing manifest file '../../build/anj_telemetry/anj_telemetry.egg-info/SOURCES.txt'
+[0.687s] running build
+[0.687s] running build_py
+[0.687s] running install
+[0.687s] running install_lib
+[0.688s] running install_data
+[0.688s] running install_egg_info
+[0.690s] removing '/home/anuj/ANUJ_DAY1/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry-0.0.0-py3.10.egg-info' (and everything under it)
+[0.690s] Copying ../../build/anj_telemetry/anj_telemetry.egg-info to /home/anuj/ANUJ_DAY1/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry-0.0.0-py3.10.egg-info
+[0.691s] running install_scripts
+[0.708s] Installing telemetry_publisher script to /home/anuj/ANUJ_DAY1/install/anj_telemetry/lib/anj_telemetry
+[0.708s] writing list of installed files to '/home/anuj/ANUJ_DAY1/build/anj_telemetry/install.log'
+[0.738s] Invoked command in '/home/anuj/ANUJ_DAY1/src/anj_telemetry' returned '0': PYTHONPATH=/home/anuj/ANUJ_DAY1/build/anj_telemetry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anuj/ANUJ_DAY1/install/anj_telemetry/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/anj_telemetry build --build-base /home/anuj/ANUJ_DAY1/build/anj_telemetry/build install --record /home/anuj/ANUJ_DAY1/build/anj_telemetry/install.log --single-version-externally-managed install_data
