@@ -1,0 +1,6 @@
+source;share/anj_telemetry/hook/pythonpath.ps1
+source;share/anj_telemetry/hook/pythonpath.dsv
+source;share/anj_telemetry/hook/pythonpath.sh
+source;share/anj_telemetry/hook/ament_prefix_path.ps1
+source;share/anj_telemetry/hook/ament_prefix_path.dsv
+source;share/anj_telemetry/hook/ament_prefix_path.sh

@@ -1,0 +1,7 @@
+flowchart TD
+    Sensors[ Sensors (Temp/Humidity/Motion/Sound) ]
+    Comms[ Comms Layer (GPS → WiFi → SatCom → LPD Fallback) ]
+    Supabase[( Supabase Storage )]
+
+    Sensors -->|data packets| Comms -->|uplink| Supabase
+

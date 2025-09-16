@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/anj_telemetry/anj_telemetry.egg-info
+writing ../../build/anj_telemetry/anj_telemetry.egg-info/PKG-INFO
+writing dependency_links to ../../build/anj_telemetry/anj_telemetry.egg-info/dependency_links.txt
+writing entry points to ../../build/anj_telemetry/anj_telemetry.egg-info/entry_points.txt
+writing requirements to ../../build/anj_telemetry/anj_telemetry.egg-info/requires.txt
+writing top-level names to ../../build/anj_telemetry/anj_telemetry.egg-info/top_level.txt
+writing manifest file '../../build/anj_telemetry/anj_telemetry.egg-info/SOURCES.txt'
+reading manifest file '../../build/anj_telemetry/anj_telemetry.egg-info/SOURCES.txt'
+writing manifest file '../../build/anj_telemetry/anj_telemetry.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/anuj/task_ws/build/anj_telemetry/build
+creating /home/anuj/task_ws/build/anj_telemetry/build/lib
+creating /home/anuj/task_ws/build/anj_telemetry/build/lib/anj_telemetry
+copying anj_telemetry/telemetry_publisher.py -> /home/anuj/task_ws/build/anj_telemetry/build/lib/anj_telemetry
+copying anj_telemetry/__init__.py -> /home/anuj/task_ws/build/anj_telemetry/build/lib/anj_telemetry
+running install
+running install_lib
+creating /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry
+copying /home/anuj/task_ws/build/anj_telemetry/build/lib/anj_telemetry/telemetry_publisher.py -> /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry
+copying /home/anuj/task_ws/build/anj_telemetry/build/lib/anj_telemetry/__init__.py -> /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry
+byte-compiling /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry/telemetry_publisher.py to telemetry_publisher.cpython-310.pyc
+byte-compiling /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/anuj/task_ws/install/anj_telemetry/share/ament_index
+creating /home/anuj/task_ws/install/anj_telemetry/share/ament_index/resource_index
+creating /home/anuj/task_ws/install/anj_telemetry/share/ament_index/resource_index/packages
+copying resource/anj_telemetry -> /home/anuj/task_ws/install/anj_telemetry/share/ament_index/resource_index/packages
+copying package.xml -> /home/anuj/task_ws/install/anj_telemetry/share/anj_telemetry
+running install_egg_info
+Copying ../../build/anj_telemetry/anj_telemetry.egg-info to /home/anuj/task_ws/install/anj_telemetry/lib/python3.10/site-packages/anj_telemetry-0.0.0-py3.10.egg-info
+running install_scripts
+Installing telemetry_publisher script to /home/anuj/task_ws/install/anj_telemetry/lib/anj_telemetry
+writing list of installed files to '/home/anuj/task_ws/build/anj_telemetry/install.log'
