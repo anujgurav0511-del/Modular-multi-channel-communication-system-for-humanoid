@@ -1,0 +1,7 @@
+[console_scripts]
+channel_selector = comm_stubs.channel_selector:main
+gps_stub = comm_stubs.gps_stub:main
+lpd_stub = comm_stubs.lpd_stub:main
+sat_stub = comm_stubs.sat_stub:main
+wifi_stub = comm_stubs.wifi_stub:main
+
