@@ -1,0 +1,21 @@
+[0.473s] Invoking command in '/home/anuj/anuj_day2/build/comm_stubs': PYTHONPATH=/home/anuj/anuj_day2/build/comm_stubs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anuj/anuj_day2/install/comm_stubs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/anuj/anuj_day2/build/comm_stubs/build --no-deps symlink_data
+[0.668s] running develop
+[0.782s] running egg_info
+[0.782s] writing comm_stubs.egg-info/PKG-INFO
+[0.782s] writing dependency_links to comm_stubs.egg-info/dependency_links.txt
+[0.783s] writing entry points to comm_stubs.egg-info/entry_points.txt
+[0.783s] writing requirements to comm_stubs.egg-info/requires.txt
+[0.783s] writing top-level names to comm_stubs.egg-info/top_level.txt
+[0.784s] reading manifest file 'comm_stubs.egg-info/SOURCES.txt'
+[0.784s] writing manifest file 'comm_stubs.egg-info/SOURCES.txt'
+[0.785s] running build_ext
+[0.785s] Creating /home/anuj/anuj_day2/install/comm_stubs/lib/python3.10/site-packages/comm-stubs.egg-link (link to .)
+[0.786s] Installing channel_selector script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+[0.786s] Installing gps_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+[0.786s] Installing lpd_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+[0.786s] Installing sat_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+[0.786s] Installing wifi_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+[0.786s] 
+[0.787s] Installed /home/anuj/anuj_day2/build/comm_stubs
+[0.787s] running symlink_data
+[0.818s] Invoked command in '/home/anuj/anuj_day2/build/comm_stubs' returned '0': PYTHONPATH=/home/anuj/anuj_day2/build/comm_stubs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anuj/anuj_day2/install/comm_stubs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/anuj/anuj_day2/build/comm_stubs/build --no-deps symlink_data

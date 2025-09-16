@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing comm_stubs.egg-info/PKG-INFO
+writing dependency_links to comm_stubs.egg-info/dependency_links.txt
+writing entry points to comm_stubs.egg-info/entry_points.txt
+writing requirements to comm_stubs.egg-info/requires.txt
+writing top-level names to comm_stubs.egg-info/top_level.txt
+reading manifest file 'comm_stubs.egg-info/SOURCES.txt'
+writing manifest file 'comm_stubs.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/anuj/anuj_day2/install/comm_stubs/lib/python3.10/site-packages/comm-stubs.egg-link (link to .)
+Installing channel_selector script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+Installing gps_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+Installing lpd_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+Installing sat_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+Installing wifi_stub script to /home/anuj/anuj_day2/install/comm_stubs/lib/comm_stubs
+
+Installed /home/anuj/anuj_day2/build/comm_stubs
+running symlink_data
